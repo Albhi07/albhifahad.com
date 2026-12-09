@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syed Albhi Fahad</title>
+<meta name="claude:search" content="A personal website and professional portfolio for a business analytics graduate student in Dublin. It shows headline impact figures, a before-and-after chart of a credit policy result, work experience, education, skills and contact links. Also called a personal website, online CV or resume page.">
+<meta name="description" content="Syed Albhi Fahad: MSc Business Analytics & AI student at UCD Smurfit, Dublin. Business analyst for HR, operations and commercial teams.">
+<meta property="og:title" content="Syed Albhi Fahad">
+<meta property="og:description" content="Business analyst for HR, operations and commercial teams. MSc Business Analytics & AI, UCD Smurfit, Dublin.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2306222e%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2726%27 fill=%27%23dff1f7%27 text-anchor=%27middle%27%3ESF%3C/text%3E%3Ccircle cx=%2750%27 cy=%2714%27 r=%276%27 fill=%27%23ff2e7e%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, credible personal site recruiters scan in 20 seconds
+   IDEA an analyst's one-page impact report: finding first, figures, then the record
+   PICTURE before/after dumbbell of bad debt 9% -> under 1% across 65,000 retailers, with impact figures beside it
+   COLOUR ice #dff1f7 ground band, ink #06222e, hot pink #ff2e7e accent on the key result; night #06222e
+   TYPE Space Grotesk 500/700 display + Inter text
+   LAYOUT laptop: name + intro left, picture right in an ice band; phone: name, picture, figures stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#06222e);--ice:light-dark(#dff1f7,#0b3342);--ink:light-dark(#06222e,#e8f5fa);--mute:light-dark(#3d5965,#a9c6d1);--line:light-dark(#b9dbe7,#1d4d5e);--pink:#ff2e7e;--card:light-dark(#ffffff,#0a2c39)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--ice);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
+nav b{font-family:"Space Grotesk",sans-serif;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+.hero{background:var(--ice)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5vw,52px);font-weight:700}
+.role{font-family:"Space Grotesk",sans-serif;font-size:21px;font-weight:500;margin:10px 0 16px}
+.hero p{max-width:60ch;margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.panel h2{font-size:20px;margin-bottom:4px}
+.panel .sub{color:var(--mute);font-size:14px;margin:0 0 10px}
+.fig{position:relative;min-height:230px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:16px}
+.figs div{border-top:2px solid var(--ink);padding-top:8px}
+.figs strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(26px,3vw,32px);line-height:1.1;white-space:nowrap}
+.figs span{font-size:14px;color:var(--mute)}
+section h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:20px}
+.jobs{display:grid;gap:22px}
+.job{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:8px 32px;padding-top:20px;border-top:1px solid var(--line)}
+.job h3{font-size:20px}
+.when{color:var(--mute);font-size:14px;white-space:nowrap}
+.org{font-size:15px;margin:4px 0 0}
+.job ul{margin:0;padding-left:1.1em}
+.job li{margin-bottom:6px}
+.job li b{color:var(--ink)}
+.alt{background:var(--ice)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.cols h3{font-size:19px;margin-bottom:8px}
+.cols p,.cols ul{margin:0 0 10px}
+.cols ul{padding-left:1.1em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:14px}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.contact p{margin:0 0 12px;max-width:60ch}
+.list{margin:0;padding:0;list-style:none}
+.list li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.list span{color:var(--mute);font-size:14px}
+footer{font-size:14px;color:var(--mute)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:65ch}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
+.help div{background:var(--ice);border-radius:12px;padding:18px}
+.help h3{font-size:18px;margin-bottom:6px}
+.help p{margin:0;font-size:15px}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px}
+.proj article{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.proj h3{font-size:19px}
+.proj p{margin:0;font-size:15px}
+.proj .tag{font-size:13px;color:var(--mute)}
+.proj a{font-weight:600;margin-top:auto}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a.hide{display:none}}
+@media(prefers-reduced-motion:no-preference){.dot{transition:cx .9s ease}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Syed Albhi Fahad</b><a href="#about" class="hide">About</a><a href="#experience">Experience</a><a href="#projects" class="hide">Projects</a><a href="#education" class="hide">Education</a><a href="#contact">Contact</a></div></nav>
+
+<header class="band hero" id="impact"><div class="wrap">
+  <div>
+    <h1>Syed Albhi Fahad</h1>
+    <p class="role">Business analyst for HR, operations and commercial teams</p>
+    <p>MSc Business Analytics &amp; AI student at UCD Smurfit, Dublin, with a BBA in Marketing and Human Resource Management. Two years at British American Tobacco writing policy, training large teams, checking work against regulation and audit standards, and turning messy data into reports people use every week.</p>
+    <p><strong>Open to part-time roles now</strong> (up to 20 hours a week in term, full-time in holiday periods), internships from June 2027 and graduate roles from September 2027.</p>
+    <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/syed-albhi-fahad">LinkedIn profile</a><a class="btn" href="#contact">Contact details</a></div>
+  </div>
+  <div class="panel">
+    <h2>Bad debt fell from 9% to under 1%</h2>
+    <p class="sub">After I redesigned and rolled out the credit policy for about 65,000 retailers (about €70,000 of credit a day)</p>
+    <div class="fig"><svg id="dumb" role="img" aria-label="Bad debt rate before the new policy was 9 percent and after it was under 1 percent"></svg></div>
+    <div class="figs">
+      <div><strong>450</strong><span>colleagues trained on the new policy, at 37 sites</span></div>
+      <div><strong>£500K</strong><span>logistics savings, about 37% of spend</span></div>
+      <div><strong>15 h</strong><span>a week of manual reporting replaced</span></div>
+    </div>
+  </div>
+</div></header>
+
+
+<section class="band about" id="about"><div class="wrap">
+  <div>
+    <h2>About me</h2>
+    <p>I studied business at IBA, Jahangirnagar University, majoring in marketing and human resource management, then spent two years at British American Tobacco in Dhaka and London. I'm now in Dublin doing an MSc in Business Analytics &amp; AI at UCD Smurfit.</p>
+    <p>The work I enjoy most sits between people and numbers: writing a clear policy, training the team that uses it, and building the report that shows whether it worked.</p>
+  </div>
+  <div class="help">
+    <div><h3>HR and admin support</h3><p>Policy documents, training sessions, compliance checks and tidy, accurate records.</p></div>
+    <div><h3>Reporting</h3><p>Excel and Power BI reports that replace manual work, with numbers people can trust.</p></div>
+    <div><h3>Analysis</h3><p>Forecasting, cost and ROI models in Excel, SQL and Python, explained in plain language.</p></div>
+    <div><h3>Working with people</h3><p>Comfortable with frontline teams, managers and senior leaders, in several languages.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs" id="jobs"></div>
+</div></section>
+
+
+<section class="band" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="proj">
+    <article><span class="tag">MSc research, in progress</span><h3>AI skills in Irish job postings</h3><p>Analysing how often Irish job adverts ask for AI skills, and how that has changed over time, using statistical methods.</p></article>
+    <article><span class="tag">UCD Rugby, 2026 to now</span><h3>Match analysis</h3><p>Supporting the head coach with analysis of weekend fixtures alongside full-time study.</p></article>
+    <article><span class="tag">Featured work</span><h3>Project 1</h3><p>A sample of my analysis work.</p><a href="https://bit.ly/438X2Py">Open project</a></article>
+    <article><span class="tag">Featured work</span><h3>Project 2</h3><p>A sample of my analysis work.</p><a href="https://bit.ly/3PmdUiL">Open project</a></article>
+  </div>
+</div></section>
+
+<section class="band alt" id="education"><div class="wrap cols">
+  <div>
+    <h3>Education</h3>
+    <p><b>MSc Business Analytics &amp; AI</b><br>UCD Michael Smurfit Graduate Business School, Dublin. Expected 2:1<br><span class="when">Sep 2026 – Aug 2027</span></p>
+    <p><b>Bachelor of Business Administration</b> (Marketing, HRM)<br>IBA, Jahangirnagar University, Dhaka. CGPA 3.30/4.00<br><span class="when">Graduated Mar 2024</span></p>
+  </div>
+  <div>
+    <h3>Skills</h3>
+    <ul class="tags" id="skills"></ul>
+  </div>
+  <div>
+    <h3>Certificates and languages</h3>
+    <ul>
+      <li>Google Project Management Certificate</li>
+      <li>MITx MicroMasters in Statistics &amp; Data Science</li>
+      <li>Data Science Specialization (Coursera)</li>
+    </ul>
+    <p>English (fluent), Bengali (native), plus French, Hindi, Urdu and Spanish.</p>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Get in touch</h2>
+    <p>Based in Dublin and on Stamp 2, so I can work up to 20 hours a week during term and full-time from 15 December to 15 January and from 1 June to 30 September. I can start straight away.</p>
+    <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/syed-albhi-fahad">Message me on LinkedIn</a></div>
+  </div>
+  <ul class="list">
+    <li><span>Email</span><a href="mailto:albhifahad.official@gmail.com">albhifahad.official@gmail.com</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/syed-albhi-fahad">linkedin.com/in/syed-albhi-fahad</a></li>
+    <li><span>Based in</span><span>Dublin, Ireland</span></li>
+  </ul>
+</div></section>
+
+<footer class="band"><div class="wrap">© 2026 Syed Albhi Fahad · Dublin, Ireland · <a href="#impact">Back to top</a></div></footer>
+
+<script>
+{
+const jobs=[
+ {t:"Marketing & Strategy Consultant",o:"British American Tobacco, London",w:"Sep 2024 – Apr 2026",b:[
+  "Reviewed trade marketing activity against national regulations and BAT Global's internal audit standards.",
+  "Combined Finance, Sales and Trade Marketing data in SQL and Power BI for a <b>£17M</b> programme across 10 London territories, linking investment decisions to territory performance.",
+  "Built forecasting dashboards in Python and Power BI for 10 territory managers, replacing about <b>15 hours a week</b> of manual reporting and improving forecast accuracy by <b>18%</b>.",
+  "Built the logistics cost and ROI model in Excel and found process changes that saved <b>£500K</b>, about 37% of logistics spend.",
+  "Used consumer data to rank expansion options across 5 territories; sales there grew <b>27%</b> within 12 months.",
+  "Presented findings and risks to 3 senior managers."]},
+ {t:"Sales & Retail Analyst (Intern)",o:"British American Tobacco, Dhaka",w:"Sep 2023 – Sep 2024",b:[
+  "Redesigned the credit policy for around <b>65,000 retailers</b> using survey data; bad debt fell from <b>9% to under 1%</b>.",
+  "Documented the policy and trained <b>450 field-force colleagues</b> across 37 distribution points so every team applied it the same way.",
+  "Built go-to-market plans for 5 brands from consumer research and competitor benchmarking, and presented them to regional leadership.",
+  "Designed engagement activity across about 88,000 retail outlets that increased sales by <b>12%</b>."]}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><div><h3>${j.t}</h3><p class="org">${j.o}</p><p class="when">${j.w}</p></div><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+const skills=["Excel (Power Query, VBA)","Power BI","SQL","Python","R","Tableau","SAP","Microsoft Office","Policy writing and training","Compliance checks","Stakeholder management","Forecasting","Process improvement","Presenting to senior leaders"];
+document.getElementById('skills').innerHTML=skills.map(s=>`<li>${s}</li>`).join('');
+const s=document.getElementById('dumb');
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight,L=86,R=W-24,mid=H/2,x=v=>L+(R-L)*v/10;
+ const ticks=[0,2,4,6,8,10].filter((t,i)=>W>=520||i%2===0);
+ s.innerHTML=`<style>text{font:14px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}</style>`+
+ ticks.map(t=>`<line x1="${x(t)}" x2="${x(t)}" y1="${mid-48}" y2="${mid+40}" stroke="var(--line)"/><text x="${x(t)}" y="${mid+60}" text-anchor="middle">${t}%</text>`).join('')+
+ `<text x="0" y="${mid+5}">Bad debt</text>`+
+ `<line x1="${x(.8)}" x2="${x(9)}" y1="${mid}" y2="${mid}" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" opacity=".25"/>`+
+ `<circle cx="${x(9)}" cy="${mid}" r="12" fill="var(--ink)"/><text x="${x(9)}" y="${mid-24}" text-anchor="middle">Before: 9%</text>`+
+ `<circle class="dot" cx="${x(.8)}" cy="${mid}" r="12" fill="var(--pink)"/><text x="${x(.8)}" y="${mid-24}" text-anchor="${W<420?'start':'middle'}">After: under 1%</text>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
