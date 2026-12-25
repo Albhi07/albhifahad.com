@@ -170,6 +170,16 @@ footer{font-size:14px;color:var(--mute)}
  .next .txt{grid-column:2!important;grid-row:1;text-align:left!important;margin:0}
  .next .btns{justify-content:flex-start}
 }
+
+.stack{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:460px}
+.stack .pola{max-width:none}
+.stack .pola:first-child{transform:rotate(-4deg);z-index:1}
+.stack .pola:last-child{transform:rotate(5deg) translate(-18px,30px)}
+.stack .pola img{aspect-ratio:3/4}
+.ch:nth-child(even) .stack{justify-self:end}
+.stack{margin-bottom:30px}
+.stack figcaption{font-size:13px}
+@media(max-width:760px){.stack .pola:last-child{transform:rotate(4deg) translate(-6px,24px)}}
 </style>
 </head>
 <body>
@@ -235,8 +245,13 @@ footer{font-size:14px;color:var(--mute)}
     </li>
     <li class="ch">
       <div class="dot" aria-hidden="true">5</div>
-      <div class="txt"><span class="yr">2026 · Dublin</span><h3>Adding AI to the toolkit</h3><p>Now at UCD Smurfit for an MSc in Business Analytics &amp; AI, researching how Irish employers ask for AI skills, and analysing matches for UCD Rugby on the side.</p><p class="learn">The dot: keep learning, out loud.</p></div>
-      <figure class="pic pola"><img src="img/dublin.jpg" alt="Fahad standing in front of a red-brick Victorian college building in Dublin" loading="lazy" width="1400" height="1097"><figcaption>Hello, Dublin ☘️</figcaption></figure>
+      <div class="txt"><span class="yr">Sep 2026 · Dublin</span><h3>Hello, Dublin ☘️</h3><p>New city, new campus, student card in hand. I moved to Ireland to join the MSc in Business Analytics &amp; AI at UCD Michael Smurfit Graduate Business School.</p><p class="learn">The dot: go where you'll grow fastest.</p></div>
+      <div class="pic stack"><figure class="pola"><img src="img/dublin.jpg" alt="Fahad in a grey hoodie in front of the red-brick UCD Smurfit building" loading="lazy" width="825" height="1100"><figcaption>First week at Smurfit</figcaption></figure><figure class="pola"><img src="img/student-card.jpg" alt="Fahad holding up his new UCD student card in front of the campus building" loading="lazy" width="825" height="1100"><figcaption>Day one, card in hand</figcaption></figure></div>
+    </li>
+    <li class="ch">
+      <div class="dot" aria-hidden="true">6</div>
+      <div class="txt"><span class="yr">2026–2027 · UCD Smurfit</span><h3>Adding AI to the toolkit</h3><p>Python, statistics and machine learning in the lecture hall, plus research on how Irish employers ask for AI skills. On weekends I analyse matches for UCD Rugby.</p><p class="learn">The dot: keep learning, out loud.</p></div>
+      <figure class="pic pola"><img src="img/lecture.jpg" alt="A Python coding lecture in a wood-panelled hall at UCD Smurfit, seen from Fahad's seat" loading="lazy" width="1400" height="1050"><figcaption>Python class, front-row view</figcaption></figure>
     </li>
     <li class="ch next">
       <div class="dot" aria-hidden="true">?</div>
