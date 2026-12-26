@@ -261,12 +261,15 @@ nav .wrap a{transition:opacity .4s ease,transform .4s ease}
 @media(min-width:1000px){body.down .rail{transform:translate(0,-50%);opacity:1}body.down nav .wrap a{opacity:0;transform:translateY(-8px);pointer-events:none}}
 @media(max-width:999px){.rail{display:none}}
 @media(prefers-reduced-motion:reduce){.rail,.rail *{transition:none!important}}
+.impact .how{margin-top:0}.impact .how h2{font-size:26px;margin-bottom:16px}.impact .how ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+#about .wrap{display:block}
+@media(max-width:520px){.impact .how ol{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <div class="prog" aria-hidden="true"></div>
-<nav><div class="wrap"><b>Fahad ☘️</b><a href="#fit" class="hide">What I do</a><a href="#story" class="hide">My story</a><a href="#gallery" class="hide">Photos</a><a href="#about" class="hide">About</a><a href="#experience">Work</a><a href="#education" class="hide">Study</a><a href="#contact">Contact</a></div></nav>
-<aside class="rail" aria-label="Sections"><span class="rl"><i></i></span><ul><li><a href="#top"><span class="lb">Home</span><span class="dt"></span></a></li><li><a href="#impact"><span class="lb">Impact</span><span class="dt"></span></a></li><li><a href="#fit"><span class="lb">What I do</span><span class="dt"></span></a></li><li><a href="#story"><span class="lb">My story</span><span class="dt"></span></a></li><li><a href="#gallery"><span class="lb">Photos</span><span class="dt"></span></a></li><li><a href="#about"><span class="lb">About</span><span class="dt"></span></a></li><li><a href="#experience"><span class="lb">Work</span><span class="dt"></span></a></li><li><a href="#projects"><span class="lb">Projects</span><span class="dt"></span></a></li><li><a href="#education"><span class="lb">Study</span><span class="dt"></span></a></li><li><a href="#contact"><span class="lb">Contact</span><span class="dt"></span></a></li></ul></aside>
+<nav><div class="wrap"><b>Fahad ☘️</b><a href="#fit" class="hide">What I do</a><a href="#story" class="hide">My story</a><a href="#about" class="hide">About</a><a href="#experience">Work</a><a href="#education" class="hide">Study</a><a href="#contact">Contact</a></div></nav>
+<aside class="rail" aria-label="Sections"><span class="rl"><i></i></span><ul><li><a href="#top"><span class="lb">Home</span><span class="dt"></span></a></li><li><a href="#impact"><span class="lb">Impact</span><span class="dt"></span></a></li><li><a href="#fit"><span class="lb">What I do</span><span class="dt"></span></a></li><li><a href="#story"><span class="lb">My story</span><span class="dt"></span></a></li><li><a href="#about"><span class="lb">About</span><span class="dt"></span></a></li><li><a href="#experience"><span class="lb">Work</span><span class="dt"></span></a></li><li><a href="#education"><span class="lb">Study</span><span class="dt"></span></a></li><li><a href="#contact"><span class="lb">Contact</span><span class="dt"></span></a></li></ul></aside>
 
 
 <header class="band hero" id="top"><div class="wrap">
@@ -280,7 +283,7 @@ nav .wrap a{transition:opacity .4s ease,transform .4s ease}
   </div>
   <div class="me">
     <img src="img/hero.jpg" alt="Fahad smiling in a navy shirt in front of a bright blue wall and green plants" width="1400" height="1346" fetchpriority="high">
-    <div class="sticker s1"><b>9% → under 1%</b> bad debt, 65,000 shops</div>
+    <div class="sticker s1"><b>🎓 MSc AI</b> UCD Smurfit</div>
     <div class="sticker s2"><b>☘️ Dublin</b> since Sep 2026</div>
   </div>
 </div></header>
@@ -296,10 +299,14 @@ nav .wrap a{transition:opacity .4s ease,transform .4s ease}
       <div><strong>15 h</strong><span>of manual reports cut each week</span></div>
     </div>
   </div>
-  <div class="reveal">
-    <h2>The work I'm proudest of</h2>
-    <p>Shops weren't paying back their credit, and the old policy wasn't helping. I asked the shopkeepers what was going wrong, rewrote the policy in plain words, and trained 450 colleagues to use it.</p>
-    <p>A year later, bad debt was under 1%. That's the kind of work I love. Part people, part numbers, and a clear result at the end.</p>
+  <div class="how reveal">
+    <h2>How I work</h2>
+    <ol>
+      <li><b>Listen</b><span>Talk to the people closest to the problem first.</span></li>
+      <li><b>Dig in</b><span>Clean the data and find what's really going on.</span></li>
+      <li><b>Keep it simple</b><span>One clear chart or rule beats ten clever ones.</span></li>
+      <li><b>Make it stick</b><span>Train the team and track the result.</span></li>
+    </ol>
   </div>
 </div></section>
 
@@ -324,15 +331,7 @@ nav .wrap a{transition:opacity .4s ease,transform .4s ease}
       <div class="face back"><h4>Proof</h4><ul><li>Forecasts 18% more accurate</li><li>Used by 10 area managers</li><li>Sales up 27% in the areas I picked</li></ul><p class="where">FMCG, pharma, supply chain, retail</p></div>
     </div></button>
   </div>
-  <div class="how">
-    <h3>How I work</h3>
-    <ol>
-      <li><b>Listen</b><span>Talk to the people closest to the problem first.</span></li>
-      <li><b>Dig in</b><span>Clean the data and find what's really going on.</span></li>
-      <li><b>Keep it simple</b><span>One clear chart or rule beats ten clever ones.</span></li>
-      <li><b>Make it stick</b><span>Train the team and track the result.</span></li>
-    </ol>
-  </div>
+
 </div></section>
 
 <section class="band story" id="story"><div class="wrap">
@@ -390,61 +389,23 @@ nav .wrap a{transition:opacity .4s ease,transform .4s ease}
     </li>
     <li class="ch next">
       <div class="dot" aria-hidden="true">?</div>
-      <div class="txt"><span class="yr">2027 · Your team?</span><h3>The next dot</h3><p>I bring four years of real results, fresh AI skills and a habit of proving what works. If your data, finance or risk team could use that, let's have a chat.</p><div class="btns"><a class="btn main" href="https://www.linkedin.com/in/syed-albhi-fahad">Connect on LinkedIn</a><a class="btn inv" href="mailto:albhifahad.official@gmail.com">Email me</a></div></div>
+      <div class="txt"><span class="yr">2027 · Your team?</span><h3>The next dot</h3><p>If your data, finance or risk team needs an analyst from September 2027, let's have a chat.</p><div class="btns"><a class="btn main" href="https://www.linkedin.com/in/syed-albhi-fahad">Connect on LinkedIn</a><a class="btn inv" href="mailto:albhifahad.official@gmail.com">Email me</a></div></div>
     </li>
   </ol>
 </div></section>
 
-<section class="band gallery" id="gallery"><div class="wrap">
-  <h2 class="split">Good people, good craic</h2>
-  <p class="lead">Work is better with a great team. A few favourite moments.</p>
-</div>
-  <div class="marquee" aria-label="Photo gallery of Fahad with colleagues">
-    <div class="track">
-      <figure class="pola"><img src="img/bat-team.jpg" alt="Fahad with about fifteen BAT Bangladesh colleagues outside the office" loading="lazy" width="1800" height="1113"><figcaption>My BAT Bangladesh crew</figcaption></figure>
-      <figure class="pola"><img src="img/jackets-big.jpg" alt="The BAT Khulna team at a retreat" loading="lazy" width="1400" height="1050"><figcaption>BAT Khulna team retreat</figcaption></figure>
-      <figure class="pola"><img src="img/gala.jpg" alt="The BAT Khulna team dressed up for the annual gala" loading="lazy" width="1280" height="960"><figcaption>Khulna crew at the annual gala</figcaption></figure>
-      <figure class="pola"><img src="img/team-night.jpg" alt="Into the Sunset team night" loading="lazy" width="1400" height="1050"><figcaption>Into the Sunset team night</figcaption></figure>
-      <figure class="pola"><img src="img/jackets.jpg" alt="Matching jackets, big smiles" loading="lazy" width="1400" height="1050"><figcaption>Matching jackets, big smiles</figcaption></figure>
-      <figure class="pola"><img src="img/boat.jpg" alt="Sunset on the river" loading="lazy" width="1400" height="1054"><figcaption>Sunset on the river</figcaption></figure>
-      <figure class="pola"><img src="img/intelsense.jpg" alt="The Intelsense AI team" loading="lazy" width="1280" height="720"><figcaption>The Intelsense AI team</figcaption></figure>
-      <figure class="pola" aria-hidden="true"><img src="img/bat-team.jpg" alt="Fahad with about fifteen BAT Bangladesh colleagues outside the office" loading="lazy" width="1800" height="1113"><figcaption>My BAT Bangladesh crew</figcaption></figure>
-      <figure class="pola" aria-hidden="true"><img src="img/jackets-big.jpg" alt="The BAT Khulna team at a retreat" loading="lazy" width="1400" height="1050"><figcaption>BAT Khulna team retreat</figcaption></figure>
-      <figure class="pola" aria-hidden="true"><img src="img/gala.jpg" alt="The BAT Khulna team dressed up for the annual gala" loading="lazy" width="1280" height="960"><figcaption>Khulna crew at the annual gala</figcaption></figure>
-      <figure class="pola" aria-hidden="true"><img src="img/team-night.jpg" alt="Into the Sunset team night" loading="lazy" width="1400" height="1050"><figcaption>Into the Sunset team night</figcaption></figure>
-      <figure class="pola" aria-hidden="true"><img src="img/jackets.jpg" alt="Matching jackets, big smiles" loading="lazy" width="1400" height="1050"><figcaption>Matching jackets, big smiles</figcaption></figure>
-      <figure class="pola" aria-hidden="true"><img src="img/boat.jpg" alt="Sunset on the river" loading="lazy" width="1400" height="1054"><figcaption>Sunset on the river</figcaption></figure>
-      <figure class="pola" aria-hidden="true"><img src="img/intelsense.jpg" alt="The Intelsense AI team" loading="lazy" width="1280" height="720"><figcaption>The Intelsense AI team</figcaption></figure>
-    </div>
-  </div>
-</section>
-
 <section class="band about" id="about"><div class="wrap">
   <div>
     <h2><img class="avatar" src="img/headshot.jpg" alt="Headshot of Syed Albhi Fahad" width="56" height="56">A bit about me</h2>
-    <p>I worked for two years at Intelsense AI, a Bangla voice-AI company, and nearly three years at British American Tobacco. I'm now studying Business Analytics &amp; AI at UCD Smurfit in Dublin.</p>
-    <p>I'm happiest where money, data and people meet. I like finding the number that matters, building the model behind it, and getting the team to act on it.</p>
+        <p>I'm happiest where money, data and people meet. I like finding the number that matters, building the model behind it, and getting the team to act on it.</p>
     <ul class="fun"><li>🗣️ I speak 6 languages</li><li>🏉 Match analyst for UCD Rugby</li><li>📊 Power BI fan</li><li>🌧️ Already used to the rain</li></ul>
   </div>
-  <div class="help">
-    <div><h3>Finance and risk</h3><p>Cost models, credit rules and budgets that hold up when the boss asks questions.</p></div>
-    <div><h3>Reports</h3><p>Excel and Power BI reports that save time and that people trust.</p></div>
-    <div><h3>Analysis</h3><p>Forecasts and cost models in Excel, SQL and Python, explained in plain English.</p></div>
-    <div><h3>People</h3><p>At ease with frontline staff, managers and senior leaders alike.</p></div>
-  </div>
+
 </div></section>
 
 <section class="band" id="experience"><div class="wrap">
   <h2 class="split">Where I've worked</h2>
   <div class="jobs" id="jobs"><article class="job"><div><h3>Marketing &amp; Strategy Consultant</h3><p class="org">British American Tobacco, Dhaka</p><p class="when">Sep 2024 – Apr 2026</p></div><ul><li>Checked trade marketing work against local laws and BAT's own audit rules.</li><li>Pulled finance, sales and marketing data together in SQL and Power BI for a <b>$17M</b> programme across 10 sales areas.</li><li>Built forecast dashboards in Python and Power BI for 10 area managers. They cut about <b>15 hours a week</b> of manual reports and made forecasts <b>18%</b> more accurate.</li><li>Built a cost model in Excel that found <b>$500K</b> in delivery savings, about 37% of the budget.</li><li>Used customer data to pick the best growth areas. Sales there grew <b>27%</b> in a year.</li><li>Presented results and risks to senior managers.</li></ul></article><article class="job"><div><h3>Sales &amp; Retail Analyst</h3><p class="org">British American Tobacco, Khulna</p><p class="when">Sep 2023 – Sep 2024</p></div><ul><li>Rewrote the credit policy for about <b>65,000 shops</b> using survey data. Bad debt fell from <b>9% to under 1%</b>.</li><li>Wrote up the policy and trained <b>450 colleagues</b> at 37 sites so every team used it the same way.</li><li>Built launch plans for 5 brands from customer research and presented them to regional leaders.</li><li>Ran a shop campaign across about 88,000 outlets that lifted sales by <b>12%</b>.</li></ul></article><article class="job"><div><h3>Marketing Manager</h3><p class="org"><a href="https://intelsense.ai/leadership" target="_blank" rel="noopener">Intelsense AI</a>, Dhaka</p><p class="when">Jan 2023 – Jun 2023</p></div><ul><li>Ran daily operations for a voice-AI software platform with <b>15+ business clients</b>.</li><li>Sped up client support by about <b>37%</b> and raised client happiness scores from <b>3.8 to 4.5</b> out of 5.</li><li>Passed client feedback to the product team, which shaped <b>3 major updates</b>.</li></ul></article><article class="job"><div><h3>Business Operations Specialist</h3><p class="org">Intelsense AI, Dhaka</p><p class="when">Jun 2021 – Dec 2022</p></div><ul><li>Helped bring Bangla voice-AI products to market and signed <b>17 partnership deals</b> from 30+ pitches.</li><li>Worked on SenseVoice (speech-to-text), HIA (a voice assistant), SenseBots and Mukher Kotha.</li></ul></article></div>
-</div></section>
-
-<section class="band" id="projects"><div class="wrap">
-  <h2>Projects</h2>
-  <div class="proj">
-    <article><span class="tag">MSc research, in progress</span><h3>AI skills in Irish job ads</h3><p>How often do Irish employers ask for AI skills, and how is that changing? I'm finding out with real job ad data.</p></article>
-    <article><span class="tag">UCD Rugby, 2026 to now</span><h3>Match analysis</h3><p>I help the head coach review weekend matches, alongside my studies.</p></article>
-  </div>
 </div></section>
 
 <section class="band alt" id="education"><div class="wrap cols">
@@ -455,7 +416,7 @@ nav .wrap a{transition:opacity .4s ease,transform .4s ease}
   </div>
   <div>
     <h3>Skills</h3>
-    <ul class="tags" id="skills"><li>Excel (Power Query, VBA)</li><li>Power BI</li><li>SQL</li><li>Python</li><li>R</li><li>Tableau</li><li>SAP</li><li>Microsoft Office</li><li>Writing policies</li><li>Training teams</li><li>Compliance checks</li><li>Working with managers</li><li>Forecasting</li><li>Fixing slow processes</li><li>Presenting to leaders</li><li>Machine learning (MSc)</li><li>Budgeting and cost models</li><li>Credit risk</li></ul>
+    <ul class="tags" id="skills"><li>Excel (Power Query, VBA)</li><li>Power BI</li><li>SQL</li><li>Python</li><li>R</li><li>Tableau</li><li>SAP</li><li>Writing policies</li><li>Training teams</li><li>Compliance checks</li><li>Forecasting</li><li>Presenting to leaders</li><li>Machine learning (MSc)</li><li>Budgeting and cost models</li><li>Credit risk</li></ul>
   </div>
   <div>
     <h3>Certificates and languages</h3>
@@ -471,7 +432,7 @@ nav .wrap a{transition:opacity .4s ease,transform .4s ease}
 <section class="band contact" id="contact"><div class="wrap">
   <div>
     <h2>Let's have a chat</h2>
-    <p>I'm based in Dublin on a Stamp 2 visa. I can work up to 20 hours a week during term, and full-time from 15 December to 15 January and from 1 June to 30 September. I can start straight away.</p>
+    <p>I'm based in Dublin. I'm open to full-time analyst roles from September 2027, and to part-time work or an internship before then.</p>
     <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/syed-albhi-fahad">Message me on LinkedIn</a></div>
   </div>
   <ul class="list">
