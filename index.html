@@ -188,6 +188,13 @@ footer{font-size:14px;color:var(--mute)}
 .ch:nth-child(even) .statcard{justify-self:end}
 .s1 b{color:#e8701f}
 .tl::after{background:linear-gradient(#169b62,#ff883e)}
+
+.minis{list-style:none;padding:0;margin:4px 0 12px;display:flex;flex-wrap:wrap;gap:8px}
+.ch:nth-child(odd) .minis{justify-content:flex-end}
+.minis li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px 12px;font-size:14px}
+.ext{color:#ffb27a;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.ext:hover{color:#fff}
+@media(max-width:760px){.ch:nth-child(odd) .minis{justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -238,8 +245,8 @@ footer{font-size:14px;color:var(--mute)}
     </li>
     <li class="ch">
       <div class="dot" aria-hidden="true">2</div>
-      <div class="txt"><span class="yr">2021–2023 · Intelsense AI</span><h3>Selling voice AI in Bangla</h3><p>In my second year at university I joined a small start-up. We built speech-to-text and voice assistants for Bangla speakers. I pitched to big companies, looked after <b>15+ clients</b> and signed <b>17 partnership deals</b>.</p><p class="learn">Lesson: tech only matters if people can use it.</p></div>
-      <div class="pic statcard"><div><strong>17</strong><span>partnership deals signed</span></div><div><strong>37%</strong><span>faster at fixing client issues</span></div><div><strong>3.8 → 4.5</strong><span>client happiness score</span></div></div>
+      <div class="txt"><span class="yr">2021–2023 · Intelsense AI</span><h3>Selling voice AI in Bangla</h3><p>In my second year at university I joined a small start-up. We built speech-to-text and voice assistants for Bangla speakers. I pitched to big companies, looked after <b>15+ clients</b> and signed <b>17 partnership deals</b>.</p><p class="learn">Lesson: tech only matters if people can use it.</p><ul class="minis"><li><b>17</b> deals</li><li><b>37%</b> faster support</li><li><b>3.8 → 4.5</b> client score</li></ul><p><a class="ext" href="https://intelsense.ai/leadership" target="_blank" rel="noopener">Meet the Intelsense AI team ↗</a></p></div>
+      <figure class="pic pola"><img style="aspect-ratio:16/9" src="img/intelsense.jpg" alt="Fahad with the Intelsense AI team in their Dhaka office" loading="lazy" width="1280" height="720"><figcaption>The Intelsense AI team in Dhaka</figcaption></figure>
     </li>
     <li class="ch">
       <div class="dot" aria-hidden="true">3</div>
@@ -354,7 +361,7 @@ const jobs=[
   "Wrote up the policy and trained <b>450 colleagues</b> at 37 sites so every team used it the same way.",
   "Built launch plans for 5 brands from customer research and presented them to regional leaders.",
   "Ran a shop campaign across about 88,000 outlets that lifted sales by <b>12%</b>."]},
- {t:"Marketing Manager",o:"Intelsense AI, Dhaka",w:"Jan 2023 – Jun 2023",b:[
+ {t:"Marketing Manager",o:"<a href=\"https://intelsense.ai/leadership\" target=\"_blank\" rel=\"noopener\">Intelsense AI</a>, Dhaka",w:"Jan 2023 – Jun 2023",b:[
   "Ran daily operations for a voice-AI software platform with <b>15+ business clients</b>.",
   "Sped up client support by about <b>37%</b> and raised client happiness scores from <b>3.8 to 4.5</b> out of 5.",
   "Passed client feedback to the product team, which shaped <b>3 major updates</b>."]},
