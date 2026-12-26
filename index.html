@@ -195,10 +195,21 @@ footer{font-size:14px;color:var(--mute)}
 .ext{color:#ffb27a;font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .ext:hover{color:#fff}
 @media(max-width:760px){.ch:nth-child(odd) .minis{justify-content:flex-start}}
+
+.gallery{background:var(--ice);overflow:hidden}
+.gallery .lead{margin:-8px 0 8px;color:var(--mute)}
+.marquee{overflow:hidden;padding:30px 0 40px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:28px;width:max-content;padding-left:28px}
+.gallery .pola{width:clamp(240px,28vw,360px);flex:none}
+.gallery .pola:nth-child(odd){transform:rotate(-2deg)}.gallery .pola:nth-child(even){transform:rotate(2deg) translateY(12px)}
+.gallery .pola:hover{transform:rotate(0) scale(1.05)}
+@media(prefers-reduced-motion:no-preference){.track{animation:slide 60s linear infinite}.marquee:hover .track{animation-play-state:paused}}
+@media(prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.track [aria-hidden]{display:none}}
+@keyframes slide{to{transform:translateX(-50%)}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Fahad ☘️</b><a href="#story" class="hide">My story</a><a href="#about" class="hide">About</a><a href="#experience">Work</a><a href="#education" class="hide">Study</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b>Fahad ☘️</b><a href="#story" class="hide">My story</a><a href="#gallery" class="hide">Photos</a><a href="#about" class="hide">About</a><a href="#experience">Work</a><a href="#education" class="hide">Study</a><a href="#contact">Contact</a></div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
   <div>
@@ -251,7 +262,7 @@ footer{font-size:14px;color:var(--mute)}
     <li class="ch">
       <div class="dot" aria-hidden="true">3</div>
       <div class="txt"><span class="yr">2023–2024 · BAT, Khulna</span><h3>The 9% problem</h3><p>At British American Tobacco, 9% of the credit given to shops was never paid back. I surveyed shopkeepers and rewrote the credit policy for about <b>65,000</b> of them.</p><p class="learn">Lesson: good rules start with good data.</p></div>
-      <figure class="pic pola"><img src="img/bat-team.jpg" alt="Fahad with about fifteen colleagues outside the BAT Bangladesh office" loading="lazy" width="1600" height="1200"><figcaption>My BAT Bangladesh crew</figcaption></figure>
+      <figure class="pic pola"><img style="aspect-ratio:16/10" src="img/bat-team.jpg" alt="Fahad with about fifteen colleagues outside the BAT Bangladesh office" loading="lazy" width="1800" height="1113"><figcaption>My BAT Bangladesh crew</figcaption></figure>
     </li>
     <li class="ch">
       <div class="dot" aria-hidden="true">4</div>
@@ -261,7 +272,7 @@ footer{font-size:14px;color:var(--mute)}
     <li class="ch">
       <div class="dot" aria-hidden="true">5</div>
       <div class="txt"><span class="yr">2024–2026 · BAT, Dhaka</span><h3>Bigger data, bigger rooms</h3><p>I pulled together finance and sales data for a <b>$17M</b> programme. My dashboards cut <b>15 hours a week</b> of manual reports, and my cost model saved <b>$500K</b>.</p><p class="learn">Lesson: the best analysis is the one people act on.</p></div>
-      <figure class="pic pola"><img src="img/team-night.jpg" alt="A big group of colleagues at a night event under colourful bunting" loading="lazy" width="1400" height="1050"><figcaption>Great team, great craic</figcaption></figure>
+      <figure class="pic pola"><img src="img/office.jpg" alt="Fahad with the strategy team in a meeting room at the BAT Dhaka office" loading="lazy" width="1600" height="1200"><figcaption>The Dhaka strategy team</figcaption></figure>
     </li>
     <li class="ch">
       <div class="dot" aria-hidden="true">6</div>
@@ -279,6 +290,28 @@ footer{font-size:14px;color:var(--mute)}
     </li>
   </ol>
 </div></section>
+
+<section class="band gallery" id="gallery"><div class="wrap">
+  <h2>Good people, good craic</h2>
+  <p class="lead">Work is better with a great team. A few favourite moments.</p>
+</div>
+  <div class="marquee" aria-label="Photo gallery of Fahad with colleagues">
+    <div class="track">
+      <figure class="pola"><img src="img/jackets-big.jpg" alt="The whole crew at a company retreat" loading="lazy" width="1400" height="1050"><figcaption>The whole crew at a company retreat</figcaption></figure>
+      <figure class="pola"><img src="img/gala.jpg" alt="Dressed up for the annual gala" loading="lazy" width="1280" height="960"><figcaption>Dressed up for the annual gala</figcaption></figure>
+      <figure class="pola"><img src="img/team-night.jpg" alt="Into the Sunset team night" loading="lazy" width="1400" height="1050"><figcaption>Into the Sunset team night</figcaption></figure>
+      <figure class="pola"><img src="img/jackets.jpg" alt="Matching jackets, big smiles" loading="lazy" width="1400" height="1050"><figcaption>Matching jackets, big smiles</figcaption></figure>
+      <figure class="pola"><img src="img/boat.jpg" alt="Sunset on the river" loading="lazy" width="1400" height="1054"><figcaption>Sunset on the river</figcaption></figure>
+      <figure class="pola"><img src="img/intelsense.jpg" alt="The Intelsense AI team" loading="lazy" width="1280" height="720"><figcaption>The Intelsense AI team</figcaption></figure>
+      <figure class="pola" aria-hidden="true"><img src="img/jackets-big.jpg" alt="The whole crew at a company retreat" loading="lazy" width="1400" height="1050"><figcaption>The whole crew at a company retreat</figcaption></figure>
+      <figure class="pola" aria-hidden="true"><img src="img/gala.jpg" alt="Dressed up for the annual gala" loading="lazy" width="1280" height="960"><figcaption>Dressed up for the annual gala</figcaption></figure>
+      <figure class="pola" aria-hidden="true"><img src="img/team-night.jpg" alt="Into the Sunset team night" loading="lazy" width="1400" height="1050"><figcaption>Into the Sunset team night</figcaption></figure>
+      <figure class="pola" aria-hidden="true"><img src="img/jackets.jpg" alt="Matching jackets, big smiles" loading="lazy" width="1400" height="1050"><figcaption>Matching jackets, big smiles</figcaption></figure>
+      <figure class="pola" aria-hidden="true"><img src="img/boat.jpg" alt="Sunset on the river" loading="lazy" width="1400" height="1054"><figcaption>Sunset on the river</figcaption></figure>
+      <figure class="pola" aria-hidden="true"><img src="img/intelsense.jpg" alt="The Intelsense AI team" loading="lazy" width="1280" height="720"><figcaption>The Intelsense AI team</figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <section class="band about" id="about"><div class="wrap">
   <div>
