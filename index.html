@@ -206,16 +206,46 @@ footer{font-size:14px;color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.track{animation:slide 60s linear infinite}.marquee:hover .track{animation-play-state:paused}}
 @media(prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.track [aria-hidden]{display:none}}
 @keyframes slide{to{transform:translateX(-50%)}}
+
+.prog{position:fixed;top:0;left:0;height:4px;width:100%;z-index:20;background:linear-gradient(90deg,#169b62,#fff 50%,#ff883e);transform-origin:left;transform:scaleX(var(--sp,0))}
+.fit .lead{color:var(--mute);margin:-8px 0 26px;max-width:62ch}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;perspective:1200px}
+.card{all:unset;cursor:pointer;display:block;height:300px}
+.card:focus-visible .in{outline:3px solid #ff883e;outline-offset:4px;border-radius:18px}
+.card .in{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.card:hover .in,.card.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px;box-shadow:0 10px 30px rgba(11,42,31,.15)}
+.front{background:var(--card);border:2px solid var(--ink)}
+.front h3{font-size:20px;margin-top:6px}.front p{margin:0;font-size:15px;color:var(--mute)}
+.suit{position:absolute;top:14px;right:18px;font-size:22px;color:#169b62}
+.card:nth-child(even) .suit{color:#e8701f}
+.ico{font-size:34px}
+.flip{margin-top:auto;font-weight:600;font-size:14px;color:#169b62}
+.back{background:linear-gradient(150deg,#0b2a1f,#14523a);color:#fff;transform:rotateY(180deg)}
+.back h4{margin:0;font:700 14px "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffb27a}
+.back ul{margin:4px 0 0;padding-left:1.1em;font-size:15px}.back li{margin-bottom:6px}
+.where{margin:auto 0 0;font-size:13px;color:#a8e6c1}
+.how{margin-top:40px;background:var(--ice);border-radius:18px;padding:24px}
+.how h3{font-size:20px;margin-bottom:14px}
+.how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:h}
+.how li{counter-increment:h;display:flex;flex-direction:column;gap:4px;position:relative;padding-top:38px}
+.how li::before{content:counter(h);position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;background:#169b62;color:#fff;display:grid;place-items:center;font:700 15px "Space Grotesk",sans-serif}
+.how li span{font-size:15px;color:var(--mute)}
+.split .w{display:inline-block}
+@media(prefers-reduced-motion:no-preference){.js .split .w{opacity:0;transform:translateY(.5em) rotate(4deg);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}.js .split.in .w{opacity:1;transform:none}}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cards{grid-template-columns:minmax(0,1fr)}.card{height:270px}.how ol{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Fahad ☘️</b><a href="#story" class="hide">My story</a><a href="#gallery" class="hide">Photos</a><a href="#about" class="hide">About</a><a href="#experience">Work</a><a href="#education" class="hide">Study</a><a href="#contact">Contact</a></div></nav>
+<div class="prog" aria-hidden="true"></div>
+<nav><div class="wrap"><b>Fahad ☘️</b><a href="#fit" class="hide">What I do</a><a href="#story" class="hide">My story</a><a href="#gallery" class="hide">Photos</a><a href="#about" class="hide">About</a><a href="#experience">Work</a><a href="#education" class="hide">Study</a><a href="#contact">Contact</a></div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
   <div>
     <span class="hi"><span class="wave">👋</span> Dia duit, I'm Fahad</span>
     <h1>Syed Albhi Fahad</h1>
-    <p class="role">I make sense of data so teams can make better calls.</p>
+    <p class="role">Business &amp; data analyst. I make sense of data so teams can make better calls.</p>
     <p>I've spent over four years working with data and people. First at a voice-AI start-up, then at British American Tobacco. I write clear policies, train teams, and build reports that show what's working.</p>
     <p>Now I'm in Dublin doing an MSc in Business Analytics &amp; AI at UCD Smurfit. <strong>I can start a part-time role now</strong>, an internship from June 2027, or a graduate role from September 2027.</p>
     <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/syed-albhi-fahad">Say hello on LinkedIn</a><a class="btn" href="#story">Read my story</a></div>
@@ -245,8 +275,40 @@ footer{font-size:14px;color:var(--mute)}
   </div>
 </div></section>
 
+<section class="band fit" id="fit"><div class="wrap">
+  <h2 class="split">Where I'd add the most value</h2>
+  <p class="lead">Four kinds of role where my experience fits best. Hover or tap a card to see the proof.</p>
+  <div class="cards">
+    <button class="card" type="button" aria-label="Commercial and BI analyst: show proof"><div class="in">
+      <div class="face front"><span class="suit">♣</span><span class="ico">📊</span><h3>Commercial &amp; BI Analyst</h3><p>Turning sales and marketing data into clear dashboards and decisions.</p><span class="flip">Tap for proof →</span></div>
+      <div class="face back"><h4>Proof</h4><ul><li>Dashboards that cut 15 hours of reports a week</li><li>Data for a $17M sales programme</li><li>Sales up 27% in the areas I picked</li></ul><p class="where">Retail, FMCG, tech, consulting</p></div>
+    </div></button>
+    <button class="card" type="button" aria-label="Forecasting and demand planning analyst: show proof"><div class="in">
+      <div class="face front"><span class="suit">♦</span><span class="ico">📈</span><h3>Forecasting &amp; Demand Planning</h3><p>Predicting what's coming so teams order, stock and spend the right amount.</p><span class="flip">Tap for proof →</span></div>
+      <div class="face back"><h4>Proof</h4><ul><li>Forecasts 18% more accurate</li><li>Python and Power BI forecast tools for 10 managers</li><li>$500K saved with a cost model</li></ul><p class="where">FMCG, pharma, supply chain, retail</p></div>
+    </div></button>
+    <button class="card" type="button" aria-label="Credit and risk analyst: show proof"><div class="in">
+      <div class="face front"><span class="suit">♠</span><span class="ico">🛡️</span><h3>Credit &amp; Risk Analyst</h3><p>Spotting risk early and setting rules that protect the business.</p><span class="flip">Tap for proof →</span></div>
+      <div class="face back"><h4>Proof</h4><ul><li>Bad debt cut from 9% to under 1%</li><li>Credit policy for 65,000 shops</li><li>Audit and compliance checks</li></ul><p class="where">Banks, fintech, payments, insurance</p></div>
+    </div></button>
+    <button class="card" type="button" aria-label="People analytics and HR operations: show proof"><div class="in">
+      <div class="face front"><span class="suit">♥</span><span class="ico">🤝</span><h3>People Analytics &amp; HR Ops</h3><p>Clear policies, good training and data that helps people teams.</p><span class="flip">Tap for proof →</span></div>
+      <div class="face back"><h4>Proof</h4><ul><li>Trained 450 colleagues at 37 sites</li><li>Degree in marketing and HR</li><li>Wrote policies people actually follow</li></ul><p class="where">HR teams, pharma, shared services</p></div>
+    </div></button>
+  </div>
+  <div class="how">
+    <h3>How I work</h3>
+    <ol>
+      <li><b>Listen</b><span>Talk to the people closest to the problem first.</span></li>
+      <li><b>Dig in</b><span>Clean the data and find what's really going on.</span></li>
+      <li><b>Keep it simple</b><span>One clear chart or rule beats ten clever ones.</span></li>
+      <li><b>Make it stick</b><span>Train the team and track the result.</span></li>
+    </ol>
+  </div>
+</div></section>
+
 <section class="band story" id="story"><div class="wrap">
-  <h2>Joining the dots</h2>
+  <h2 class="split">Joining the dots</h2>
   <p class="lead">Every job taught me something I still use. Scroll down and watch them link up.</p>
   <ol class="tl" id="tl">
     <li class="ch">
@@ -292,7 +354,7 @@ footer{font-size:14px;color:var(--mute)}
 </div></section>
 
 <section class="band gallery" id="gallery"><div class="wrap">
-  <h2>Good people, good craic</h2>
+  <h2 class="split">Good people, good craic</h2>
   <p class="lead">Work is better with a great team. A few favourite moments.</p>
 </div>
   <div class="marquee" aria-label="Photo gallery of Fahad with colleagues">
@@ -329,7 +391,7 @@ footer{font-size:14px;color:var(--mute)}
 </div></section>
 
 <section class="band" id="experience"><div class="wrap">
-  <h2>Where I've worked</h2>
+  <h2 class="split">Where I've worked</h2>
   <div class="jobs" id="jobs"></div>
 </div></section>
 
@@ -424,7 +486,12 @@ const prog=()=>{const r=tl.getBoundingClientRect(),vh=innerHeight;const p=Math.m
 addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
 const cnt=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cnt.unobserve(e.target);const el=e.target,txt=el.textContent,m=txt.match(/[\d,.]+/);if(!m||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const end=parseFloat(m[0].replace(/,/g,'')),t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1200),v=Math.round(end*(1-Math.pow(1-k,3)));el.textContent=txt.replace(m[0],v.toLocaleString('en-IE'));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
 document.querySelectorAll('.figs strong').forEach(el=>cnt.observe(el));
-document.querySelectorAll('.reveal,.job,.proj article').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+
+addEventListener('scroll',()=>{const h=document.documentElement;document.querySelector('.prog').style.setProperty('--sp',(h.scrollTop/(h.scrollHeight-innerHeight)).toFixed(4))},{passive:true});
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>c.classList.toggle('on')));
+document.querySelectorAll('.split').forEach(h=>{h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="w" style="transition-delay:${i*70}ms">${w}</span>`).join(' ')});
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){document.querySelectorAll('.pola').forEach(p=>{p.addEventListener('mousemove',e=>{const r=p.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;p.style.transform=`perspective(700px) rotateY(${x*10}deg) rotateX(${-y*10}deg) scale(1.03)`});p.addEventListener('mouseleave',()=>{p.style.transform=''})})}
+document.querySelectorAll('.reveal,.job,.proj article,.split').forEach(el=>{el.classList.add('reveal');io.observe(el)});
 }
 </script>
 </body>
